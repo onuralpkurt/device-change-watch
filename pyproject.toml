@@ -1,0 +1,14 @@
+[build-system]
+requires=["setuptools>=68"]
+build-backend="setuptools.build_meta"
+[project]
+name="device-change-watch"
+version="1.0.0"
+description="Local baseline and configuration drift checker"
+readme="README.md"
+requires-python=">=3.10"
+license={file="LICENSE"}
+[project.scripts]
+device-change-watch="device_change_watch:main"
+[tool.setuptools]
+py-modules=["device_change_watch"]
